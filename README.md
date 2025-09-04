@@ -1,27 +1,40 @@
-# Frontend
+# 🗂️ People Management Frontend
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 8.3.29.
+This is a frontend application built with **Angular** and **Bootstrap 5** for managing a collection of people. It connects to the backend API to perform CRUD operations and provides a responsive, user-friendly interface.
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+## 🌟 Features
 
-## Code scaffolding
+- **Dashboard** to navigate between different actions: View, Add, Edit, Delete people  
+- **CRUD Operations** integrated with backend API:  
+  - **View People** – See all people in a table  
+  - **Add Person** – Add a new person with form validation  
+  - **Edit Person** – Update existing person details  
+  - **Delete Person** – Remove one or multiple people  
+- **Responsive Design** using Bootstrap  
+- **Form Validation** using Angular Reactive Forms  
+- **Dynamic Routing** with Angular Router  
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## 🛠️ Installation
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+### 1. Clone the repository
 
-## Running unit tests
+```bash
+https://github.com/Greeshma2005/people-app-frontend.git
+cd frontend
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+### 2. Install dependencies
+```bash
+npm install
+```
 
-## Running end-to-end tests
+### 3. Start the Angular application
+```bash
+ng serve
+```
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
 
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
